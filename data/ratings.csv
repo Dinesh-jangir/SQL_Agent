@@ -1,0 +1,224 @@
+rating_id,ride_id,rider_id,driver_id,rating,review,rating_date
+RT00001,R00001,U0011,U0013,4,Reached the destination on time.,2026-11-06
+RT00002,R00002,U0074,U0096,5,Driving was safe and professional.,2026-10-23
+RT00003,R00010,U0036,U0039,5,Driver was polite and punctual.,2026-05-25
+RT00004,R00012,U0090,U0074,2,Could improve the pickup coordination.,2026-06-12
+RT00005,R00013,U0085,U0085,4,Overall a good experience.,2026-09-15
+RT00006,R00017,U0013,U0067,5,Could improve the pickup coordination.,2026-01-24
+RT00007,R00018,U0019,U0074,3,Driving was safe and professional.,2026-03-31
+RT00008,R00019,U0064,U0089,5,Clean vehicle and good experience.,2026-08-24
+RT00009,R00021,U0039,U0078,4,Driving was safe and professional.,2026-07-15
+RT00010,R00023,U0100,U0085,5,Clean vehicle and good experience.,2026-11-22
+RT00011,R00024,U0085,U0061,4,Could improve the pickup coordination.,2026-06-08
+RT00012,R00025,U0038,U0082,5,Could improve the pickup coordination.,2026-10-04
+RT00013,R00026,U0033,U0089,1,Overall a good experience.,2026-08-28
+RT00014,R00027,U0093,U0061,4,Reached the destination on time.,2026-07-22
+RT00015,R00028,U0096,U0061,5,Overall a good experience.,2026-02-25
+RT00016,R00030,U0064,U0097,5,Driving was safe and professional.,2026-07-18
+RT00017,R00032,U0028,U0067,5,Reached the destination on time.,2026-07-08
+RT00018,R00035,U0001,U0090,2,Driver was polite and punctual.,2026-03-31
+RT00019,R00036,U0031,U0096,3,Driver was polite and punctual.,2026-01-27
+RT00020,R00038,U0085,U0040,5,Driving was safe and professional.,2026-09-03
+RT00021,R00039,U0057,U0007,4,Driving was safe and professional.,2026-02-03
+RT00022,R00041,U0028,U0024,5,Clean vehicle and good experience.,2026-08-21
+RT00023,R00044,U0097,U0024,4,Could improve the pickup coordination.,2026-06-30
+RT00024,R00045,U0029,U0088,4,Driver was polite and punctual.,2026-02-28
+RT00025,R00046,U0099,U0089,4,Driving was safe and professional.,2026-01-15
+RT00026,R00048,U0068,U0078,5,Reached the destination on time.,2026-03-22
+RT00027,R00052,U0018,U0039,5,Driver was polite and punctual.,2026-01-04
+RT00028,R00053,U0091,U0074,3,Clean vehicle and good experience.,2026-08-12
+RT00029,R00055,U0059,U0089,5,Overall a good experience.,2026-05-05
+RT00030,R00063,U0068,U0040,1,Driving was safe and professional.,2026-07-18
+RT00031,R00066,U0085,U0097,4,Smooth and comfortable ride.,2026-10-14
+RT00032,R00070,U0099,U0013,4,Overall a good experience.,2026-07-30
+RT00033,R00072,U0060,U0039,5,Driving was safe and professional.,2026-04-13
+RT00034,R00073,U0048,U0090,3,Overall a good experience.,2026-05-26
+RT00035,R00075,U0050,U0007,3,Overall a good experience.,2026-02-20
+RT00036,R00081,U0009,U0056,5,Driver was polite and punctual.,2026-01-23
+RT00037,R00082,U0100,U0061,5,Clean vehicle and good experience.,2026-02-02
+RT00038,R00084,U0100,U0051,5,Reached the destination on time.,2026-08-12
+RT00039,R00086,U0038,U0082,5,Driver was polite and punctual.,2026-06-06
+RT00040,R00088,U0086,U0006,4,Clean vehicle and good experience.,2026-03-15
+RT00041,R00092,U0079,U0009,4,Could improve the pickup coordination.,2026-02-07
+RT00042,R00094,U0090,U0006,5,Overall a good experience.,2026-03-04
+RT00043,R00098,U0091,U0074,5,Overall a good experience.,2026-05-09
+RT00044,R00100,U0044,U0089,4,Driving was safe and professional.,2026-01-24
+RT00045,R00103,U0019,U0082,5,Driving was safe and professional.,2026-07-09
+RT00046,R00104,U0035,U0067,5,Could improve the pickup coordination.,2026-05-29
+RT00047,R00105,U0021,U0089,5,Driving was safe and professional.,2026-03-23
+RT00048,R00108,U0047,U0051,5,Driver was polite and punctual.,2026-10-11
+RT00049,R00110,U0078,U0040,4,Overall a good experience.,2026-01-20
+RT00050,R00113,U0040,U0085,5,Smooth and comfortable ride.,2026-12-02
+RT00051,R00114,U0022,U0040,4,Reached the destination on time.,2026-10-21
+RT00052,R00115,U0020,U0024,5,Reached the destination on time.,2026-03-12
+RT00053,R00119,U0037,U0097,5,Driving was safe and professional.,2026-05-29
+RT00054,R00120,U0057,U0006,4,Driver was polite and punctual.,2026-10-03
+RT00055,R00123,U0026,U0039,5,Driving was safe and professional.,2026-02-15
+RT00056,R00124,U0005,U0089,5,Clean vehicle and good experience.,2026-07-23
+RT00057,R00131,U0091,U0039,5,Driving was safe and professional.,2026-11-11
+RT00058,R00133,U0011,U0040,5,Driving was safe and professional.,2026-10-16
+RT00059,R00136,U0040,U0032,4,Clean vehicle and good experience.,2026-04-22
+RT00060,R00137,U0070,U0051,4,Could improve the pickup coordination.,2026-07-29
+RT00061,R00142,U0077,U0061,5,Clean vehicle and good experience.,2026-07-25
+RT00062,R00144,U0085,U0040,2,Smooth and comfortable ride.,2026-02-01
+RT00063,R00145,U0081,U0061,4,Reached the destination on time.,2026-06-26
+RT00064,R00149,U0010,U0078,4,Overall a good experience.,2026-06-05
+RT00065,R00153,U0071,U0089,5,Smooth and comfortable ride.,2026-06-18
+RT00066,R00156,U0053,U0084,5,Driving was safe and professional.,2026-04-22
+RT00067,R00160,U0090,U0074,5,Overall a good experience.,2026-07-27
+RT00068,R00161,U0090,U0031,5,Reached the destination on time.,2026-10-17
+RT00069,R00162,U0089,U0035,5,Clean vehicle and good experience.,2026-05-24
+RT00070,R00164,U0050,U0061,5,Clean vehicle and good experience.,2026-09-14
+RT00071,R00166,U0024,U0061,5,Driver was polite and punctual.,2026-02-07
+RT00072,R00167,U0020,U0032,4,Driving was safe and professional.,2026-02-16
+RT00073,R00170,U0032,U0096,5,Could improve the pickup coordination.,2026-03-13
+RT00074,R00171,U0056,U0090,5,Smooth and comfortable ride.,2026-07-04
+RT00075,R00173,U0043,U0067,5,Driver was polite and punctual.,2026-06-14
+RT00076,R00174,U0051,U0082,5,Could improve the pickup coordination.,2026-07-12
+RT00077,R00175,U0073,U0078,3,Clean vehicle and good experience.,2026-08-25
+RT00078,R00176,U0053,U0061,5,Smooth and comfortable ride.,2026-05-10
+RT00079,R00178,U0090,U0035,5,Reached the destination on time.,2026-03-27
+RT00080,R00181,U0004,U0083,4,Driver was polite and punctual.,2026-03-01
+RT00081,R00183,U0003,U0088,5,Driving was safe and professional.,2026-09-22
+RT00082,R00185,U0055,U0097,5,Reached the destination on time.,2026-05-23
+RT00083,R00186,U0047,U0082,5,Could improve the pickup coordination.,2026-12-10
+RT00084,R00188,U0079,U0096,5,Overall a good experience.,2026-03-02
+RT00085,R00192,U0091,U0089,5,Reached the destination on time.,2026-10-17
+RT00086,R00196,U0031,U0078,5,Driver was polite and punctual.,2026-11-12
+RT00087,R00197,U0073,U0056,5,Clean vehicle and good experience.,2026-05-30
+RT00088,R00198,U0087,U0089,5,Smooth and comfortable ride.,2026-05-22
+RT00089,R00199,U0092,U0082,3,Clean vehicle and good experience.,2026-10-23
+RT00090,R00201,U0100,U0088,4,Reached the destination on time.,2026-02-02
+RT00091,R00204,U0055,U0078,5,Clean vehicle and good experience.,2026-05-21
+RT00092,R00205,U0084,U0031,5,Smooth and comfortable ride.,2026-04-30
+RT00093,R00207,U0055,U0052,4,Clean vehicle and good experience.,2026-07-16
+RT00094,R00212,U0007,U0085,5,Smooth and comfortable ride.,2026-05-04
+RT00095,R00214,U0099,U0007,5,Reached the destination on time.,2026-05-15
+RT00096,R00215,U0065,U0009,4,Clean vehicle and good experience.,2026-11-24
+RT00097,R00217,U0040,U0052,5,Smooth and comfortable ride.,2026-02-14
+RT00098,R00218,U0086,U0032,4,Could improve the pickup coordination.,2026-01-06
+RT00099,R00219,U0093,U0090,4,Reached the destination on time.,2026-03-02
+RT00100,R00221,U0033,U0039,4,Could improve the pickup coordination.,2026-09-18
+RT00101,R00222,U0061,U0056,4,Clean vehicle and good experience.,2026-10-11
+RT00102,R00223,U0093,U0082,3,Driving was safe and professional.,2026-09-15
+RT00103,R00228,U0008,U0084,4,Reached the destination on time.,2026-09-24
+RT00104,R00230,U0031,U0009,5,Could improve the pickup coordination.,2026-06-12
+RT00105,R00233,U0090,U0013,5,Driver was polite and punctual.,2026-02-16
+RT00106,R00235,U0018,U0097,5,Driving was safe and professional.,2026-04-12
+RT00107,R00237,U0043,U0097,5,Overall a good experience.,2026-10-21
+RT00108,R00241,U0065,U0082,3,Driver was polite and punctual.,2026-06-13
+RT00109,R00243,U0095,U0051,5,Driver was polite and punctual.,2026-03-30
+RT00110,R00244,U0046,U0089,5,Reached the destination on time.,2026-10-18
+RT00111,R00245,U0064,U0090,4,Overall a good experience.,2026-02-16
+RT00112,R00246,U0001,U0082,5,Smooth and comfortable ride.,2026-06-15
+RT00113,R00254,U0041,U0090,3,Driving was safe and professional.,2026-07-12
+RT00114,R00255,U0012,U0082,5,Overall a good experience.,2026-11-07
+RT00115,R00256,U0025,U0024,4,Overall a good experience.,2026-02-19
+RT00116,R00257,U0007,U0056,5,Smooth and comfortable ride.,2026-12-05
+RT00117,R00258,U0022,U0006,5,Reached the destination on time.,2026-06-07
+RT00118,R00262,U0074,U0035,5,Smooth and comfortable ride.,2026-07-22
+RT00119,R00264,U0088,U0024,5,Overall a good experience.,2026-02-04
+RT00120,R00265,U0036,U0040,4,Smooth and comfortable ride.,2026-08-01
+RT00121,R00267,U0074,U0013,3,Driving was safe and professional.,2026-07-26
+RT00122,R00269,U0036,U0089,5,Overall a good experience.,2026-06-03
+RT00123,R00272,U0023,U0078,1,Smooth and comfortable ride.,2026-08-22
+RT00124,R00273,U0060,U0040,5,Clean vehicle and good experience.,2026-07-10
+RT00125,R00279,U0062,U0007,5,Driving was safe and professional.,2026-05-14
+RT00126,R00280,U0020,U0040,4,Smooth and comfortable ride.,2026-03-13
+RT00127,R00281,U0054,U0097,5,Could improve the pickup coordination.,2026-04-24
+RT00128,R00282,U0086,U0056,4,Driver was polite and punctual.,2026-02-19
+RT00129,R00283,U0098,U0089,5,Reached the destination on time.,2026-04-24
+RT00130,R00286,U0026,U0082,5,Driver was polite and punctual.,2026-06-11
+RT00131,R00287,U0023,U0082,4,Overall a good experience.,2026-04-18
+RT00132,R00290,U0089,U0035,5,Smooth and comfortable ride.,2026-07-16
+RT00133,R00292,U0022,U0089,5,Overall a good experience.,2026-03-09
+RT00134,R00294,U0084,U0089,5,Driver was polite and punctual.,2026-08-02
+RT00135,R00295,U0020,U0078,3,Clean vehicle and good experience.,2026-12-06
+RT00136,R00296,U0014,U0040,5,Reached the destination on time.,2026-09-12
+RT00137,R00297,U0026,U0056,5,Reached the destination on time.,2026-10-08
+RT00138,R00298,U0031,U0056,5,Clean vehicle and good experience.,2026-10-21
+RT00139,R00302,U0024,U0097,5,Reached the destination on time.,2026-07-17
+RT00140,R00303,U0022,U0097,5,Reached the destination on time.,2026-02-23
+RT00141,R00304,U0057,U0031,5,Overall a good experience.,2026-09-05
+RT00142,R00305,U0034,U0006,5,Overall a good experience.,2026-09-23
+RT00143,R00306,U0094,U0074,3,Reached the destination on time.,2026-10-13
+RT00144,R00308,U0071,U0006,5,Reached the destination on time.,2026-08-24
+RT00145,R00309,U0058,U0082,5,Overall a good experience.,2026-07-26
+RT00146,R00317,U0089,U0039,4,Smooth and comfortable ride.,2026-05-31
+RT00147,R00321,U0008,U0078,5,Could improve the pickup coordination.,2026-03-16
+RT00148,R00327,U0081,U0013,5,Smooth and comfortable ride.,2026-06-12
+RT00149,R00328,U0065,U0031,5,Driving was safe and professional.,2026-06-28
+RT00150,R00329,U0038,U0078,4,Smooth and comfortable ride.,2026-12-09
+RT00151,R00332,U0013,U0031,1,Overall a good experience.,2026-12-10
+RT00152,R00333,U0014,U0078,4,Driver was polite and punctual.,2026-08-24
+RT00153,R00336,U0065,U0097,5,Overall a good experience.,2026-08-13
+RT00154,R00338,U0094,U0006,5,Reached the destination on time.,2026-01-22
+RT00155,R00340,U0033,U0078,5,Driving was safe and professional.,2026-10-09
+RT00156,R00341,U0033,U0097,5,Driving was safe and professional.,2026-07-02
+RT00157,R00347,U0070,U0083,3,Could improve the pickup coordination.,2026-10-29
+RT00158,R00349,U0073,U0061,5,Reached the destination on time.,2026-01-21
+RT00159,R00352,U0067,U0090,1,Smooth and comfortable ride.,2026-06-26
+RT00160,R00355,U0021,U0006,5,Reached the destination on time.,2026-03-07
+RT00161,R00356,U0074,U0084,5,Overall a good experience.,2026-09-22
+RT00162,R00358,U0077,U0084,5,Could improve the pickup coordination.,2026-03-27
+RT00163,R00361,U0012,U0083,5,Overall a good experience.,2026-11-29
+RT00164,R00362,U0068,U0024,5,Smooth and comfortable ride.,2026-10-29
+RT00165,R00367,U0091,U0097,1,Smooth and comfortable ride.,2026-08-17
+RT00166,R00371,U0025,U0051,4,Smooth and comfortable ride.,2026-07-04
+RT00167,R00373,U0012,U0090,5,Overall a good experience.,2026-05-22
+RT00168,R00376,U0059,U0035,5,Driving was safe and professional.,2026-02-04
+RT00169,R00380,U0080,U0056,4,Reached the destination on time.,2026-12-06
+RT00170,R00382,U0036,U0097,5,Smooth and comfortable ride.,2026-09-27
+RT00171,R00384,U0075,U0097,3,Overall a good experience.,2026-10-08
+RT00172,R00386,U0017,U0096,5,Smooth and comfortable ride.,2026-10-12
+RT00173,R00390,U0003,U0024,4,Could improve the pickup coordination.,2026-10-23
+RT00174,R00393,U0091,U0090,4,Smooth and comfortable ride.,2026-10-28
+RT00175,R00394,U0003,U0084,5,Reached the destination on time.,2026-03-27
+RT00176,R00401,U0039,U0056,5,Could improve the pickup coordination.,2026-10-08
+RT00177,R00404,U0080,U0067,4,Could improve the pickup coordination.,2026-06-14
+RT00178,R00405,U0014,U0009,5,Overall a good experience.,2026-04-30
+RT00179,R00408,U0099,U0052,3,Smooth and comfortable ride.,2026-01-18
+RT00180,R00409,U0027,U0083,4,Smooth and comfortable ride.,2026-11-19
+RT00181,R00410,U0062,U0006,5,Reached the destination on time.,2026-12-08
+RT00182,R00412,U0089,U0013,5,Overall a good experience.,2026-03-22
+RT00183,R00413,U0098,U0006,5,Smooth and comfortable ride.,2026-10-02
+RT00184,R00414,U0083,U0039,5,Reached the destination on time.,2026-07-13
+RT00185,R00415,U0091,U0067,4,Driver was polite and punctual.,2026-10-18
+RT00186,R00416,U0077,U0089,5,Could improve the pickup coordination.,2026-08-19
+RT00187,R00420,U0083,U0089,5,Clean vehicle and good experience.,2026-07-07
+RT00188,R00421,U0027,U0006,4,Reached the destination on time.,2026-07-04
+RT00189,R00424,U0072,U0024,5,Driving was safe and professional.,2026-08-23
+RT00190,R00425,U0024,U0090,5,Driver was polite and punctual.,2026-10-01
+RT00191,R00426,U0042,U0088,4,Overall a good experience.,2026-11-08
+RT00192,R00428,U0039,U0056,5,Driver was polite and punctual.,2026-01-12
+RT00193,R00431,U0089,U0052,5,Smooth and comfortable ride.,2026-10-23
+RT00194,R00435,U0061,U0096,4,Could improve the pickup coordination.,2026-02-13
+RT00195,R00437,U0010,U0090,1,Clean vehicle and good experience.,2026-12-10
+RT00196,R00438,U0077,U0006,3,Driving was safe and professional.,2026-06-29
+RT00197,R00440,U0019,U0088,5,Clean vehicle and good experience.,2026-06-06
+RT00198,R00442,U0085,U0040,5,Smooth and comfortable ride.,2026-05-26
+RT00199,R00443,U0084,U0056,5,Clean vehicle and good experience.,2026-02-25
+RT00200,R00446,U0046,U0056,5,Could improve the pickup coordination.,2026-11-17
+RT00201,R00447,U0004,U0090,3,Overall a good experience.,2026-07-21
+RT00202,R00451,U0004,U0039,3,Smooth and comfortable ride.,2026-08-15
+RT00203,R00454,U0050,U0083,5,Driving was safe and professional.,2026-04-26
+RT00204,R00455,U0053,U0074,5,Driving was safe and professional.,2026-08-13
+RT00205,R00456,U0032,U0024,5,Smooth and comfortable ride.,2026-07-21
+RT00206,R00460,U0015,U0031,3,Overall a good experience.,2026-08-19
+RT00207,R00461,U0026,U0035,4,Clean vehicle and good experience.,2026-11-29
+RT00208,R00463,U0043,U0096,4,Reached the destination on time.,2026-01-27
+RT00209,R00464,U0037,U0006,5,Driving was safe and professional.,2026-01-02
+RT00210,R00465,U0064,U0090,5,Clean vehicle and good experience.,2026-04-22
+RT00211,R00467,U0019,U0051,4,Reached the destination on time.,2026-12-08
+RT00212,R00468,U0007,U0097,1,Driving was safe and professional.,2026-11-09
+RT00213,R00470,U0071,U0007,5,Smooth and comfortable ride.,2026-05-21
+RT00214,R00471,U0079,U0051,5,Reached the destination on time.,2026-09-05
+RT00215,R00472,U0055,U0013,5,Driver was polite and punctual.,2026-11-11
+RT00216,R00473,U0024,U0035,5,Driving was safe and professional.,2026-03-02
+RT00217,R00474,U0027,U0085,5,Reached the destination on time.,2026-06-29
+RT00218,R00480,U0024,U0013,5,Smooth and comfortable ride.,2026-05-20
+RT00219,R00481,U0039,U0078,5,Overall a good experience.,2026-01-20
+RT00220,R00486,U0035,U0084,4,Driving was safe and professional.,2026-11-15
+RT00221,R00488,U0057,U0051,3,Driving was safe and professional.,2026-02-24
+RT00222,R00489,U0077,U0035,5,Driver was polite and punctual.,2026-06-20
+RT00223,R00496,U0074,U0089,5,Overall a good experience.,2026-10-12

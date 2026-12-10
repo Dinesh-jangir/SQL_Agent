@@ -1,0 +1,501 @@
+ride_id,rider_id,driver_id,vehicle_id,city,pickup_location,dropoff_location,ride_date,ride_time,distance_km,duration_minutes,fare_amount,ride_status
+R00001,U0011,U0013,V020,Jaipur,C-Scheme,Railway Station,2026-11-06,08:32:00,2.9,7,91.6,completed
+R00002,U0074,U0096,V019,Jaipur,Airport,Railway Station,2026-10-23,01:22:00,27.2,62,444.04,completed
+R00003,U0057,U0089,V030,Bengaluru,Indiranagar,Electronic City,2026-02-16,16:02:00,13.5,34,261.42,cancelled
+R00004,U0021,U0082,V011,Chandigarh,Panchkula,Mohali,2026-10-09,01:15:00,17.0,42,264.46,cancelled
+R00005,U0099,U0097,V013,Jaipur,Railway Station,Tonk Road,2026-07-31,01:51:00,8.2,21,182.83,cancelled
+R00006,U0081,U0067,V015,Jaipur,Malviya Nagar,Mansarovar,2026-03-09,09:49:00,16.5,50,228.03,in_progress
+R00007,U0081,U0013,V020,Pune,Kothrud,Viman Nagar,2026-01-08,18:51:00,15.5,36,317.38,in_progress
+R00008,U0015,U0067,V015,Delhi,IGI Airport,Dwarka,2026-05-30,17:22:00,25.3,66,407.87,cancelled
+R00009,U0061,U0074,V008,Ahmedabad,Airport,Satellite,2026-04-08,20:27:00,18.8,62,379.19,cancelled
+R00010,U0036,U0039,V025,Chandigarh,Mohali,Airport,2026-05-25,10:11:00,29.6,85,516.81,completed
+R00011,U0020,U0067,V015,Ahmedabad,Maninagar,Airport,2026-10-06,12:52:00,17.0,42,243.86,in_progress
+R00012,U0090,U0074,V008,Chandigarh,Sector 22,Panchkula,2026-06-12,16:08:00,25.3,81,385.91,completed
+R00013,U0085,U0085,V026,Mumbai,Dadar,Andheri,2026-09-15,20:08:00,13.0,28,273.87,completed
+R00014,U0013,U0040,V017,Ahmedabad,Navrangpura,Satellite,2026-12-02,05:16:00,4.5,14,100.73,cancelled
+R00015,U0080,U0052,V023,Chandigarh,Sector 17,Mohali,2026-07-14,10:48:00,22.7,76,371.69,in_progress
+R00016,U0070,U0051,V002,Delhi,Dwarka,Rohini,2026-02-16,14:48:00,34.3,108,605.29,completed
+R00017,U0013,U0067,V015,Mumbai,BKC,Powai,2026-01-24,11:04:00,28.3,69,423.47,completed
+R00018,U0019,U0074,V008,Chandigarh,Airport,Sector 22,2026-03-31,02:41:00,22.1,57,401.88,completed
+R00019,U0064,U0089,V030,Mumbai,Bandra,Dadar,2026-08-24,08:42:00,24.0,80,385.49,completed
+R00020,U0037,U0061,V022,Mumbai,Andheri,Dadar,2026-10-28,10:12:00,23.1,61,328.0,completed
+R00021,U0039,U0078,V007,Chandigarh,Panchkula,Sector 17,2026-07-15,19:31:00,13.8,34,269.85,completed
+R00022,U0003,U0089,V027,Chandigarh,Mohali,Sector 17,2026-01-26,20:41:00,26.6,86,527.16,in_progress
+R00023,U0100,U0085,V026,Pune,Wakad,Viman Nagar,2026-11-22,06:29:00,22.5,68,415.99,completed
+R00024,U0085,U0061,V022,Mumbai,BKC,Andheri,2026-06-08,15:02:00,3.1,8,79.67,completed
+R00025,U0038,U0082,V011,Chandigarh,Sector 22,Airport,2026-10-04,12:29:00,19.5,66,385.75,completed
+R00026,U0033,U0089,V030,Ahmedabad,Maninagar,Airport,2026-08-28,02:34:00,6.6,23,162.09,completed
+R00027,U0093,U0061,V022,Chandigarh,Airport,Mohali,2026-07-22,00:28:00,10.7,23,187.49,completed
+R00028,U0096,U0061,V022,Bengaluru,MG Road,Electronic City,2026-02-25,23:02:00,9.7,20,219.19,completed
+R00029,U0072,U0082,V011,Pune,Hinjewadi,Shivajinagar,2026-11-29,13:56:00,5.9,12,105.98,completed
+R00030,U0064,U0097,V004,Delhi,Dwarka,Karol Bagh,2026-07-18,15:29:00,14.2,49,276.01,completed
+R00031,U0070,U0024,V014,Mumbai,Dadar,Andheri,2026-11-12,13:55:00,33.0,80,580.01,cancelled
+R00032,U0028,U0067,V015,Ahmedabad,Satellite,Maninagar,2026-07-08,18:35:00,31.8,94,380.33,completed
+R00033,U0036,U0078,V007,Delhi,Saket,Connaught Place,2026-11-25,21:49:00,21.7,44,415.66,completed
+R00034,U0032,U0084,V005,Pune,Hinjewadi,Kothrud,2026-04-21,07:57:00,12.8,28,276.74,in_progress
+R00035,U0001,U0090,V009,Mumbai,Bandra,Colaba,2026-03-31,03:45:00,23.8,49,286.18,completed
+R00036,U0031,U0096,V019,Hyderabad,Hitech City,Gachibowli,2026-01-27,04:19:00,26.5,74,487.84,completed
+R00037,U0061,U0067,V015,Hyderabad,Banjara Hills,Hitech City,2026-09-15,07:33:00,33.2,69,611.03,cancelled
+R00038,U0085,U0040,V017,Bengaluru,Electronic City,Whitefield,2026-09-03,13:42:00,16.1,35,309.23,completed
+R00039,U0057,U0007,V003,Delhi,Rohini,Karol Bagh,2026-02-03,04:18:00,11.1,33,210.78,completed
+R00040,U0042,U0097,V013,Bengaluru,Electronic City,MG Road,2026-02-28,22:20:00,23.5,74,432.46,completed
+R00041,U0028,U0024,V014,Ahmedabad,Satellite,SG Highway,2026-08-21,13:36:00,15.7,34,262.3,completed
+R00042,U0086,U0090,V009,Hyderabad,Gachibowli,Secunderabad,2026-02-16,02:54:00,5.1,11,129.91,completed
+R00043,U0017,U0090,V018,Jaipur,Tonk Road,Airport,2026-06-18,22:52:00,6.0,15,140.93,in_progress
+R00044,U0097,U0024,V014,Jaipur,Mansarovar,Tonk Road,2026-06-30,03:32:00,21.1,49,380.71,completed
+R00045,U0029,U0088,V028,Delhi,Rohini,Karol Bagh,2026-02-28,09:30:00,20.9,67,412.97,completed
+R00046,U0099,U0089,V027,Jaipur,Tonk Road,Railway Station,2026-01-15,06:09:00,11.0,35,246.23,completed
+R00047,U0045,U0056,V001,Mumbai,Bandra,Colaba,2026-02-05,04:50:00,26.5,92,331.88,cancelled
+R00048,U0068,U0078,V007,Chandigarh,Panchkula,Airport,2026-03-22,12:37:00,12.3,31,272.21,completed
+R00049,U0077,U0007,V003,Jaipur,Malviya Nagar,Airport,2026-01-26,23:00:00,4.7,13,109.94,in_progress
+R00050,U0078,U0067,V015,Chandigarh,Mohali,Sector 22,2026-02-28,11:46:00,16.2,39,305.92,in_progress
+R00051,U0063,U0040,V017,Bengaluru,Whitefield,Indiranagar,2026-11-03,01:52:00,2.3,6,72.37,cancelled
+R00052,U0018,U0039,V025,Bengaluru,Koramangala,MG Road,2026-01-04,16:58:00,26.7,60,403.36,completed
+R00053,U0091,U0074,V008,Hyderabad,Hitech City,Secunderabad,2026-08-12,00:38:00,17.2,36,265.46,completed
+R00054,U0055,U0096,V019,Chandigarh,Panchkula,Mohali,2026-07-27,00:42:00,33.9,77,673.12,completed
+R00055,U0059,U0089,V027,Hyderabad,Hitech City,Secunderabad,2026-05-05,14:52:00,21.4,60,335.22,completed
+R00056,U0040,U0032,V024,Hyderabad,Gachibowli,Madhapur,2026-02-09,17:25:00,22.9,64,313.96,completed
+R00057,U0100,U0056,V012,Hyderabad,Gachibowli,Banjara Hills,2026-03-16,08:44:00,8.5,25,188.16,completed
+R00058,U0084,U0007,V003,Mumbai,BKC,Dadar,2026-10-16,19:46:00,16.8,57,298.35,cancelled
+R00059,U0082,U0013,V020,Hyderabad,Madhapur,Gachibowli,2026-02-04,16:00:00,16.6,41,252.04,cancelled
+R00060,U0008,U0056,V012,Delhi,Rohini,Saket,2026-01-20,01:56:00,14.2,35,269.39,cancelled
+R00061,U0012,U0013,V020,Chandigarh,Panchkula,Sector 17,2026-10-20,22:14:00,8.2,24,164.0,cancelled
+R00062,U0008,U0067,V015,Delhi,Rohini,Connaught Place,2026-11-27,05:53:00,3.3,10,107.43,in_progress
+R00063,U0068,U0040,V017,Mumbai,Powai,BKC,2026-07-18,13:57:00,27.6,83,334.01,completed
+R00064,U0081,U0006,V021,Hyderabad,Hitech City,Madhapur,2026-10-13,23:09:00,14.8,35,306.43,completed
+R00065,U0078,U0088,V028,Mumbai,Powai,Andheri,2026-12-06,04:49:00,32.3,80,558.72,in_progress
+R00066,U0085,U0097,V013,Mumbai,Colaba,Andheri,2026-10-14,12:51:00,23.2,58,303.68,completed
+R00067,U0090,U0089,V027,Delhi,IGI Airport,Saket,2026-07-05,00:37:00,14.0,32,211.99,in_progress
+R00068,U0099,U0083,V016,Pune,Kothrud,Wakad,2026-02-09,10:05:00,29.9,64,551.44,completed
+R00069,U0095,U0035,V029,Jaipur,Railway Station,Mansarovar,2026-03-09,20:23:00,14.4,32,296.74,in_progress
+R00070,U0099,U0013,V020,Mumbai,BKC,Dadar,2026-07-30,12:26:00,24.3,57,385.15,completed
+R00071,U0037,U0039,V025,Ahmedabad,Satellite,Airport,2026-08-29,06:37:00,14.1,48,310.93,completed
+R00072,U0060,U0039,V025,Bengaluru,Electronic City,MG Road,2026-04-13,20:38:00,6.6,16,149.09,completed
+R00073,U0048,U0090,V018,Delhi,IGI Airport,Karol Bagh,2026-05-26,02:51:00,27.2,66,538.62,completed
+R00074,U0019,U0089,V027,Chandigarh,Sector 17,Sector 22,2026-06-28,00:54:00,15.7,41,254.84,cancelled
+R00075,U0050,U0007,V003,Hyderabad,Gachibowli,Hitech City,2026-02-20,22:11:00,13.1,29,180.52,completed
+R00076,U0061,U0052,V023,Mumbai,BKC,Dadar,2026-11-12,00:10:00,31.9,65,425.91,cancelled
+R00077,U0020,U0090,V018,Chandigarh,Sector 17,Mohali,2026-06-04,04:09:00,3.6,9,106.72,completed
+R00078,U0059,U0007,V003,Delhi,Saket,Karol Bagh,2026-01-09,21:34:00,19.0,45,259.55,in_progress
+R00079,U0055,U0056,V001,Hyderabad,Gachibowli,Secunderabad,2026-12-07,22:48:00,4.8,17,95.92,completed
+R00080,U0068,U0090,V018,Jaipur,C-Scheme,Airport,2026-11-22,13:12:00,34.4,82,394.03,completed
+R00081,U0009,U0056,V012,Pune,Hinjewadi,Viman Nagar,2026-01-23,12:01:00,20.0,64,276.52,completed
+R00082,U0100,U0061,V022,Ahmedabad,SG Highway,Satellite,2026-02-02,15:37:00,3.2,7,99.78,completed
+R00083,U0006,U0082,V011,Bengaluru,MG Road,Electronic City,2026-08-31,08:38:00,3.2,10,85.24,in_progress
+R00084,U0100,U0051,V002,Hyderabad,Madhapur,Hitech City,2026-08-12,13:39:00,26.5,89,402.21,completed
+R00085,U0024,U0083,V016,Ahmedabad,Maninagar,Airport,2026-08-06,02:41:00,16.2,57,233.31,completed
+R00086,U0038,U0082,V011,Delhi,Connaught Place,Rohini,2026-06-06,15:13:00,21.9,58,399.95,completed
+R00087,U0045,U0067,V015,Jaipur,Railway Station,Mansarovar,2026-08-11,09:22:00,23.1,74,287.92,in_progress
+R00088,U0086,U0006,V021,Chandigarh,Mohali,Sector 22,2026-03-15,20:44:00,24.4,65,316.72,completed
+R00089,U0031,U0039,V025,Hyderabad,Madhapur,Secunderabad,2026-01-17,20:39:00,7.1,19,139.7,in_progress
+R00090,U0057,U0039,V025,Delhi,Karol Bagh,Dwarka,2026-07-07,13:35:00,12.4,30,276.19,in_progress
+R00091,U0004,U0032,V024,Mumbai,Dadar,Colaba,2026-10-15,04:01:00,10.6,25,193.57,cancelled
+R00092,U0079,U0009,V010,Ahmedabad,Satellite,Navrangpura,2026-02-07,15:25:00,7.7,24,191.11,completed
+R00093,U0088,U0088,V028,Hyderabad,Madhapur,Hitech City,2026-10-05,09:54:00,31.4,103,560.16,in_progress
+R00094,U0090,U0006,V021,Mumbai,Powai,Colaba,2026-03-04,06:51:00,28.1,66,450.94,completed
+R00095,U0047,U0090,V018,Hyderabad,Secunderabad,Gachibowli,2026-02-14,02:14:00,12.2,43,245.93,in_progress
+R00096,U0068,U0024,V014,Chandigarh,Airport,Sector 17,2026-06-12,21:55:00,4.4,12,109.49,completed
+R00097,U0017,U0035,V029,Mumbai,Bandra,Dadar,2026-01-29,04:14:00,19.1,47,263.84,in_progress
+R00098,U0091,U0074,V008,Hyderabad,Banjara Hills,Madhapur,2026-05-09,06:42:00,23.0,65,300.91,completed
+R00099,U0039,U0013,V020,Delhi,Karol Bagh,Dwarka,2026-10-25,05:15:00,7.6,22,182.7,in_progress
+R00100,U0044,U0089,V027,Jaipur,Airport,Vaishali Nagar,2026-01-24,21:53:00,27.4,66,370.99,completed
+R00101,U0074,U0024,V014,Jaipur,C-Scheme,Railway Station,2026-05-29,21:54:00,33.6,92,624.34,in_progress
+R00102,U0088,U0097,V013,Bengaluru,Electronic City,Whitefield,2026-03-22,15:00:00,15.7,42,250.07,completed
+R00103,U0019,U0082,V011,Hyderabad,Madhapur,Secunderabad,2026-07-09,17:34:00,20.5,51,336.06,completed
+R00104,U0035,U0067,V015,Pune,Kothrud,Hinjewadi,2026-05-29,13:06:00,30.5,80,614.26,completed
+R00105,U0021,U0089,V027,Hyderabad,Banjara Hills,Madhapur,2026-03-23,17:00:00,34.9,94,670.12,completed
+R00106,U0064,U0056,V001,Delhi,Saket,Karol Bagh,2026-05-04,07:20:00,21.3,44,311.94,cancelled
+R00107,U0077,U0035,V029,Ahmedabad,Maninagar,Navrangpura,2026-08-09,04:34:00,31.1,96,569.8,completed
+R00108,U0047,U0051,V002,Chandigarh,Sector 17,Sector 22,2026-10-11,09:51:00,4.4,12,119.27,completed
+R00109,U0036,U0089,V027,Delhi,Dwarka,Connaught Place,2026-07-11,11:34:00,20.4,52,275.49,cancelled
+R00110,U0078,U0040,V017,Chandigarh,Airport,Sector 17,2026-01-20,04:40:00,25.5,82,419.19,completed
+R00111,U0020,U0013,V020,Mumbai,Powai,Colaba,2026-03-25,13:24:00,34.7,108,485.45,completed
+R00112,U0044,U0040,V017,Ahmedabad,Airport,Maninagar,2026-01-09,12:34:00,12.9,28,222.36,cancelled
+R00113,U0040,U0085,V026,Jaipur,Tonk Road,C-Scheme,2026-12-02,19:44:00,21.1,65,366.81,completed
+R00114,U0022,U0040,V017,Chandigarh,Sector 22,Airport,2026-10-21,23:54:00,5.6,11,116.81,completed
+R00115,U0020,U0024,V014,Pune,Shivajinagar,Wakad,2026-03-12,17:42:00,8.8,22,185.45,completed
+R00116,U0068,U0097,V013,Hyderabad,Gachibowli,Secunderabad,2026-06-25,18:38:00,13.7,43,270.89,in_progress
+R00117,U0083,U0085,V026,Bengaluru,MG Road,Electronic City,2026-05-07,09:31:00,20.4,48,427.63,completed
+R00118,U0039,U0039,V025,Bengaluru,Indiranagar,Electronic City,2026-09-03,11:54:00,20.5,70,383.15,completed
+R00119,U0037,U0097,V004,Chandigarh,Panchkula,Mohali,2026-05-29,01:26:00,11.5,35,195.85,completed
+R00120,U0057,U0006,V021,Bengaluru,Electronic City,Indiranagar,2026-10-03,09:15:00,32.8,100,413.52,completed
+R00121,U0079,U0032,V024,Pune,Kothrud,Hinjewadi,2026-04-26,21:46:00,9.7,21,170.83,in_progress
+R00122,U0061,U0097,V004,Mumbai,Andheri,Colaba,2026-07-28,22:17:00,32.9,109,515.37,completed
+R00123,U0026,U0039,V025,Bengaluru,Koramangala,MG Road,2026-02-15,22:15:00,20.9,59,390.02,completed
+R00124,U0005,U0089,V030,Mumbai,Dadar,Bandra,2026-07-23,16:54:00,8.1,25,189.59,completed
+R00125,U0038,U0035,V029,Jaipur,Vaishali Nagar,Mansarovar,2026-11-05,03:39:00,32.6,82,504.31,in_progress
+R00126,U0083,U0090,V018,Ahmedabad,Satellite,SG Highway,2026-04-09,03:50:00,12.9,40,249.27,completed
+R00127,U0092,U0031,V006,Jaipur,Railway Station,Mansarovar,2026-10-18,23:01:00,27.0,61,523.04,completed
+R00128,U0052,U0089,V027,Chandigarh,Airport,Mohali,2026-07-25,22:50:00,5.1,18,117.92,completed
+R00129,U0032,U0056,V001,Bengaluru,Electronic City,Indiranagar,2026-05-17,11:15:00,12.0,37,166.24,cancelled
+R00130,U0084,U0056,V012,Pune,Hinjewadi,Wakad,2026-06-07,05:27:00,15.4,42,323.06,cancelled
+R00131,U0091,U0039,V025,Bengaluru,Whitefield,Koramangala,2026-11-11,07:32:00,9.2,20,149.68,completed
+R00132,U0096,U0013,V020,Hyderabad,Secunderabad,Banjara Hills,2026-12-07,07:27:00,27.1,82,461.32,in_progress
+R00133,U0011,U0040,V017,Ahmedabad,Airport,Maninagar,2026-10-16,03:49:00,4.0,11,103.2,completed
+R00134,U0074,U0090,V018,Mumbai,Bandra,Powai,2026-08-15,03:58:00,24.4,75,396.35,in_progress
+R00135,U0066,U0067,V015,Jaipur,C-Scheme,Malviya Nagar,2026-08-01,15:35:00,20.6,58,375.73,in_progress
+R00136,U0040,U0032,V024,Jaipur,C-Scheme,Mansarovar,2026-04-22,19:44:00,4.4,12,116.74,completed
+R00137,U0070,U0051,V002,Delhi,Saket,Connaught Place,2026-07-29,06:08:00,27.4,86,560.26,completed
+R00138,U0083,U0024,V014,Hyderabad,Secunderabad,Banjara Hills,2026-07-12,02:44:00,24.5,73,408.92,cancelled
+R00139,U0084,U0088,V028,Hyderabad,Hitech City,Gachibowli,2026-07-21,18:03:00,6.2,22,153.58,in_progress
+R00140,U0097,U0056,V001,Bengaluru,Electronic City,MG Road,2026-07-14,07:50:00,10.2,26,172.3,in_progress
+R00141,U0093,U0039,V025,Delhi,Connaught Place,Saket,2026-01-09,08:12:00,8.8,19,135.66,in_progress
+R00142,U0077,U0061,V022,Jaipur,Malviya Nagar,Railway Station,2026-07-25,14:58:00,9.7,23,217.4,completed
+R00143,U0008,U0084,V005,Bengaluru,Indiranagar,Koramangala,2026-11-03,22:57:00,29.0,68,563.7,in_progress
+R00144,U0085,U0040,V017,Pune,Shivajinagar,Viman Nagar,2026-02-01,19:00:00,33.3,111,651.2,completed
+R00145,U0081,U0061,V022,Chandigarh,Airport,Panchkula,2026-06-26,21:57:00,24.2,77,356.42,completed
+R00146,U0054,U0024,V014,Mumbai,Powai,Dadar,2026-10-03,16:09:00,10.0,23,222.18,completed
+R00147,U0019,U0085,V026,Ahmedabad,Navrangpura,SG Highway,2026-10-13,18:05:00,6.4,15,120.71,cancelled
+R00148,U0083,U0007,V003,Ahmedabad,Maninagar,Navrangpura,2026-04-08,01:45:00,10.9,33,213.15,in_progress
+R00149,U0010,U0078,V007,Pune,Shivajinagar,Kothrud,2026-06-05,00:31:00,9.0,21,195.06,completed
+R00150,U0096,U0039,V025,Ahmedabad,Satellite,Airport,2026-05-03,18:50:00,12.6,31,223.87,cancelled
+R00151,U0084,U0056,V012,Bengaluru,Koramangala,MG Road,2026-09-12,15:54:00,5.3,18,120.39,in_progress
+R00152,U0041,U0089,V030,Pune,Viman Nagar,Wakad,2026-01-24,19:12:00,30.5,95,354.45,cancelled
+R00153,U0071,U0089,V030,Chandigarh,Mohali,Sector 22,2026-06-18,07:51:00,14.5,47,255.16,completed
+R00154,U0084,U0061,V022,Hyderabad,Madhapur,Secunderabad,2026-08-24,05:44:00,26.2,66,340.0,cancelled
+R00155,U0070,U0083,V016,Mumbai,Colaba,Andheri,2026-01-18,02:32:00,33.2,100,605.38,in_progress
+R00156,U0053,U0084,V005,Pune,Hinjewadi,Kothrud,2026-04-22,17:15:00,17.0,36,312.57,completed
+R00157,U0079,U0089,V030,Ahmedabad,SG Highway,Navrangpura,2026-09-30,18:49:00,15.6,32,302.4,completed
+R00158,U0069,U0009,V010,Jaipur,Tonk Road,Railway Station,2026-04-02,03:39:00,32.3,90,438.05,cancelled
+R00159,U0080,U0040,V017,Bengaluru,Koramangala,MG Road,2026-02-10,12:44:00,33.7,91,455.76,cancelled
+R00160,U0090,U0074,V008,Bengaluru,Whitefield,MG Road,2026-07-27,12:56:00,14.4,39,271.52,completed
+R00161,U0090,U0031,V006,Delhi,Saket,IGI Airport,2026-10-17,03:15:00,31.5,106,425.14,completed
+R00162,U0089,U0035,V029,Ahmedabad,Maninagar,Navrangpura,2026-05-24,18:32:00,20.6,42,423.19,completed
+R00163,U0041,U0056,V001,Pune,Wakad,Kothrud,2026-02-09,10:12:00,7.4,17,174.59,cancelled
+R00164,U0050,U0061,V022,Hyderabad,Secunderabad,Gachibowli,2026-09-14,11:48:00,3.8,10,111.68,completed
+R00165,U0044,U0013,V020,Chandigarh,Mohali,Sector 17,2026-08-19,16:44:00,9.5,27,172.1,completed
+R00166,U0024,U0061,V022,Chandigarh,Sector 17,Mohali,2026-02-07,02:48:00,10.8,28,229.19,completed
+R00167,U0020,U0032,V024,Chandigarh,Mohali,Airport,2026-02-16,00:10:00,33.1,88,602.81,completed
+R00168,U0014,U0084,V005,Delhi,Dwarka,Saket,2026-10-13,18:56:00,18.9,41,249.24,cancelled
+R00169,U0071,U0007,V003,Hyderabad,Secunderabad,Hitech City,2026-07-31,13:14:00,27.7,86,461.49,completed
+R00170,U0032,U0096,V019,Mumbai,BKC,Dadar,2026-03-13,09:10:00,11.9,33,170.78,completed
+R00171,U0056,U0090,V009,Chandigarh,Mohali,Panchkula,2026-07-04,08:35:00,33.2,102,525.15,completed
+R00172,U0079,U0078,V007,Ahmedabad,Navrangpura,Satellite,2026-01-04,13:30:00,13.0,38,269.08,completed
+R00173,U0043,U0067,V015,Hyderabad,Secunderabad,Gachibowli,2026-06-14,20:35:00,33.3,77,472.16,completed
+R00174,U0051,U0082,V011,Bengaluru,Electronic City,Indiranagar,2026-07-12,09:34:00,28.9,75,363.62,completed
+R00175,U0073,U0078,V007,Mumbai,BKC,Colaba,2026-08-25,07:09:00,16.5,40,312.89,completed
+R00176,U0053,U0061,V022,Ahmedabad,Satellite,Maninagar,2026-05-10,22:28:00,7.1,19,140.09,completed
+R00177,U0058,U0013,V020,Ahmedabad,Airport,SG Highway,2026-09-17,23:36:00,15.8,32,340.71,in_progress
+R00178,U0090,U0035,V029,Delhi,Connaught Place,Dwarka,2026-03-27,22:05:00,22.2,63,395.88,completed
+R00179,U0083,U0097,V013,Hyderabad,Secunderabad,Hitech City,2026-02-20,08:49:00,9.3,29,184.7,completed
+R00180,U0089,U0096,V019,Pune,Shivajinagar,Viman Nagar,2026-08-26,23:11:00,21.4,59,325.44,cancelled
+R00181,U0004,U0083,V016,Delhi,Rohini,Saket,2026-03-01,04:50:00,13.5,34,275.29,completed
+R00182,U0067,U0083,V016,Hyderabad,Secunderabad,Hitech City,2026-08-20,10:53:00,4.2,9,113.87,cancelled
+R00183,U0003,U0088,V028,Hyderabad,Hitech City,Gachibowli,2026-09-22,05:57:00,20.2,50,324.51,completed
+R00184,U0060,U0074,V008,Chandigarh,Sector 22,Airport,2026-07-22,00:59:00,26.3,87,414.41,cancelled
+R00185,U0055,U0097,V013,Jaipur,Railway Station,Malviya Nagar,2026-05-23,02:08:00,21.1,68,357.96,completed
+R00186,U0047,U0082,V011,Pune,Shivajinagar,Hinjewadi,2026-12-10,16:42:00,19.4,57,343.23,completed
+R00187,U0079,U0097,V013,Delhi,Rohini,IGI Airport,2026-11-13,05:53:00,28.9,88,411.37,cancelled
+R00188,U0079,U0096,V019,Delhi,IGI Airport,Dwarka,2026-03-02,08:08:00,12.1,28,241.52,completed
+R00189,U0066,U0097,V013,Chandigarh,Airport,Sector 22,2026-07-16,14:26:00,8.1,24,176.55,in_progress
+R00190,U0083,U0089,V030,Mumbai,Colaba,Bandra,2026-05-28,04:47:00,8.2,27,172.71,cancelled
+R00191,U0046,U0056,V001,Ahmedabad,Satellite,Airport,2026-10-15,17:15:00,23.6,62,385.44,cancelled
+R00192,U0091,U0089,V027,Ahmedabad,SG Highway,Satellite,2026-10-17,01:03:00,28.3,66,336.33,completed
+R00193,U0029,U0090,V018,Bengaluru,Indiranagar,Electronic City,2026-09-11,18:45:00,18.9,54,279.57,in_progress
+R00194,U0070,U0089,V027,Hyderabad,Banjara Hills,Hitech City,2026-10-07,07:27:00,34.7,75,651.23,cancelled
+R00195,U0097,U0074,V008,Bengaluru,Whitefield,Electronic City,2026-06-28,02:58:00,16.5,58,325.18,completed
+R00196,U0031,U0078,V007,Hyderabad,Banjara Hills,Secunderabad,2026-11-12,04:45:00,27.9,90,526.25,completed
+R00197,U0073,U0056,V012,Bengaluru,MG Road,Indiranagar,2026-05-30,09:52:00,20.9,72,350.76,completed
+R00198,U0087,U0089,V027,Delhi,Dwarka,Saket,2026-05-22,22:23:00,6.2,20,120.93,completed
+R00199,U0092,U0082,V011,Pune,Shivajinagar,Wakad,2026-10-23,21:35:00,10.9,29,198.34,completed
+R00200,U0082,U0085,V026,Delhi,Saket,Karol Bagh,2026-07-08,15:31:00,33.4,83,379.74,completed
+R00201,U0100,U0088,V028,Delhi,IGI Airport,Saket,2026-02-02,18:14:00,15.1,52,308.1,completed
+R00202,U0064,U0090,V009,Hyderabad,Madhapur,Banjara Hills,2026-10-23,04:27:00,20.7,56,316.04,in_progress
+R00203,U0088,U0039,V025,Jaipur,Vaishali Nagar,Airport,2026-01-09,04:14:00,32.7,73,506.35,cancelled
+R00204,U0055,U0078,V007,Mumbai,BKC,Powai,2026-05-21,03:11:00,23.6,56,359.98,completed
+R00205,U0084,U0031,V006,Jaipur,C-Scheme,Railway Station,2026-04-30,14:39:00,23.6,72,281.23,completed
+R00206,U0062,U0007,V003,Mumbai,Colaba,Bandra,2026-08-16,00:19:00,2.3,6,70.5,in_progress
+R00207,U0055,U0052,V023,Mumbai,Dadar,Andheri,2026-07-16,03:02:00,26.1,56,379.61,completed
+R00208,U0039,U0084,V005,Chandigarh,Sector 22,Airport,2026-09-29,19:13:00,2.3,7,77.11,completed
+R00209,U0093,U0078,V007,Mumbai,Dadar,Colaba,2026-04-22,02:57:00,31.6,70,396.03,cancelled
+R00210,U0094,U0097,V013,Hyderabad,Secunderabad,Madhapur,2026-05-07,09:27:00,23.3,55,404.03,completed
+R00211,U0093,U0013,V020,Bengaluru,Whitefield,Koramangala,2026-09-23,20:42:00,18.8,59,283.01,completed
+R00212,U0007,U0085,V026,Pune,Shivajinagar,Wakad,2026-05-04,17:03:00,23.1,49,460.77,completed
+R00213,U0002,U0056,V012,Hyderabad,Gachibowli,Secunderabad,2026-08-04,12:28:00,20.0,45,329.78,in_progress
+R00214,U0099,U0007,V003,Jaipur,Tonk Road,Vaishali Nagar,2026-05-15,07:21:00,3.3,7,101.44,completed
+R00215,U0065,U0009,V010,Chandigarh,Panchkula,Airport,2026-11-24,18:18:00,19.7,44,256.82,completed
+R00216,U0011,U0040,V017,Pune,Kothrud,Viman Nagar,2026-10-28,21:39:00,27.2,81,474.44,cancelled
+R00217,U0040,U0052,V023,Chandigarh,Sector 22,Sector 17,2026-02-14,14:49:00,5.8,17,105.87,completed
+R00218,U0086,U0032,V024,Mumbai,Andheri,BKC,2026-01-06,05:35:00,18.4,46,314.65,completed
+R00219,U0093,U0090,V009,Mumbai,Powai,Bandra,2026-03-02,01:00:00,13.1,35,237.76,completed
+R00220,U0034,U0052,V023,Delhi,Saket,IGI Airport,2026-07-04,01:53:00,18.5,53,291.22,in_progress
+R00221,U0033,U0039,V025,Delhi,Karol Bagh,Connaught Place,2026-09-18,00:05:00,3.5,12,87.7,completed
+R00222,U0061,U0056,V012,Chandigarh,Sector 22,Airport,2026-10-11,22:22:00,15.8,39,262.19,completed
+R00223,U0093,U0082,V011,Bengaluru,Whitefield,Koramangala,2026-09-15,22:58:00,31.8,72,593.2,completed
+R00224,U0006,U0097,V013,Delhi,Saket,Rohini,2026-06-17,02:56:00,20.3,41,284.66,completed
+R00225,U0073,U0085,V026,Bengaluru,MG Road,Indiranagar,2026-07-08,20:11:00,34.1,119,624.12,cancelled
+R00226,U0094,U0035,V029,Pune,Kothrud,Hinjewadi,2026-01-13,07:57:00,19.9,59,368.2,cancelled
+R00227,U0002,U0082,V011,Jaipur,Airport,Railway Station,2026-06-07,03:32:00,8.8,31,166.25,cancelled
+R00228,U0008,U0084,V005,Bengaluru,Whitefield,MG Road,2026-09-24,14:05:00,25.1,64,516.15,completed
+R00229,U0011,U0096,V019,Delhi,Karol Bagh,Dwarka,2026-02-08,20:12:00,20.7,55,431.63,cancelled
+R00230,U0031,U0009,V010,Bengaluru,Koramangala,Electronic City,2026-06-12,15:27:00,11.0,23,175.07,completed
+R00231,U0100,U0039,V025,Delhi,Dwarka,Connaught Place,2026-08-19,15:54:00,12.4,27,208.98,completed
+R00232,U0099,U0078,V007,Ahmedabad,Maninagar,SG Highway,2026-03-03,03:05:00,7.2,22,170.55,completed
+R00233,U0090,U0013,V020,Jaipur,Malviya Nagar,Mansarovar,2026-02-16,08:28:00,34.0,88,399.98,completed
+R00234,U0039,U0090,V009,Mumbai,Andheri,Dadar,2026-10-12,18:46:00,10.2,27,220.8,cancelled
+R00235,U0018,U0097,V004,Jaipur,Vaishali Nagar,Malviya Nagar,2026-04-12,13:40:00,14.3,42,270.97,completed
+R00236,U0075,U0096,V019,Bengaluru,Whitefield,MG Road,2026-04-12,22:02:00,16.6,36,346.22,completed
+R00237,U0043,U0097,V004,Jaipur,C-Scheme,Vaishali Nagar,2026-10-21,14:47:00,29.1,75,343.72,completed
+R00238,U0088,U0024,V014,Mumbai,Powai,Bandra,2026-05-21,09:33:00,16.7,37,304.3,completed
+R00239,U0079,U0074,V008,Bengaluru,Electronic City,MG Road,2026-09-03,02:04:00,4.9,13,112.49,in_progress
+R00240,U0083,U0035,V029,Pune,Wakad,Hinjewadi,2026-07-03,16:22:00,20.0,55,409.28,cancelled
+R00241,U0065,U0082,V011,Chandigarh,Mohali,Sector 22,2026-06-13,20:22:00,9.2,31,201.46,completed
+R00242,U0008,U0085,V026,Ahmedabad,Airport,Maninagar,2026-04-30,05:26:00,5.3,16,110.71,in_progress
+R00243,U0095,U0051,V002,Pune,Wakad,Shivajinagar,2026-03-30,06:00:00,9.8,24,208.1,completed
+R00244,U0046,U0089,V030,Jaipur,Railway Station,Airport,2026-10-18,19:14:00,6.7,23,162.45,completed
+R00245,U0064,U0090,V018,Bengaluru,Indiranagar,Electronic City,2026-02-16,01:55:00,9.7,23,187.96,completed
+R00246,U0001,U0082,V011,Pune,Kothrud,Viman Nagar,2026-06-15,02:01:00,2.7,8,94.29,completed
+R00247,U0100,U0097,V004,Hyderabad,Hitech City,Madhapur,2026-10-28,03:26:00,13.1,33,291.05,cancelled
+R00248,U0094,U0024,V014,Ahmedabad,Maninagar,Satellite,2026-11-11,12:10:00,9.4,27,153.83,in_progress
+R00249,U0040,U0032,V024,Bengaluru,Indiranagar,MG Road,2026-10-21,13:21:00,30.1,95,499.73,completed
+R00250,U0024,U0013,V020,Hyderabad,Banjara Hills,Gachibowli,2026-02-23,16:56:00,6.6,21,125.14,in_progress
+R00251,U0041,U0031,V006,Delhi,IGI Airport,Rohini,2026-01-06,09:03:00,8.9,27,162.07,cancelled
+R00252,U0014,U0032,V024,Jaipur,Vaishali Nagar,C-Scheme,2026-08-03,05:40:00,31.2,85,463.34,cancelled
+R00253,U0070,U0097,V013,Delhi,Saket,Karol Bagh,2026-03-25,15:24:00,4.4,14,100.68,completed
+R00254,U0041,U0090,V009,Delhi,Connaught Place,Rohini,2026-07-12,05:29:00,26.2,74,518.78,completed
+R00255,U0012,U0082,V011,Ahmedabad,Navrangpura,SG Highway,2026-11-07,14:49:00,7.2,15,130.32,completed
+R00256,U0025,U0024,V014,Bengaluru,Koramangala,MG Road,2026-02-19,01:41:00,15.0,42,261.28,completed
+R00257,U0007,U0056,V012,Jaipur,C-Scheme,Vaishali Nagar,2026-12-05,21:20:00,21.8,50,268.05,completed
+R00258,U0022,U0006,V021,Bengaluru,Whitefield,Electronic City,2026-06-07,13:34:00,17.5,58,261.74,completed
+R00259,U0083,U0090,V018,Chandigarh,Sector 22,Mohali,2026-07-09,06:22:00,16.7,40,281.9,cancelled
+R00260,U0029,U0089,V027,Bengaluru,MG Road,Whitefield,2026-12-08,03:18:00,4.8,12,116.39,completed
+R00261,U0097,U0096,V019,Pune,Wakad,Hinjewadi,2026-09-25,14:17:00,33.9,103,669.68,cancelled
+R00262,U0074,U0035,V029,Pune,Shivajinagar,Viman Nagar,2026-07-22,01:11:00,18.6,62,365.0,completed
+R00263,U0087,U0013,V020,Mumbai,Andheri,Dadar,2026-03-27,07:13:00,28.7,63,441.36,completed
+R00264,U0088,U0024,V014,Pune,Kothrud,Viman Nagar,2026-02-04,02:58:00,14.8,38,236.44,completed
+R00265,U0036,U0040,V017,Ahmedabad,Navrangpura,SG Highway,2026-08-01,05:06:00,6.9,20,161.1,completed
+R00266,U0013,U0089,V030,Delhi,Karol Bagh,Connaught Place,2026-10-02,11:44:00,31.0,74,537.69,completed
+R00267,U0074,U0013,V020,Ahmedabad,Navrangpura,Satellite,2026-07-26,04:54:00,22.4,68,349.99,completed
+R00268,U0051,U0035,V029,Hyderabad,Gachibowli,Hitech City,2026-05-18,12:42:00,2.7,9,79.36,cancelled
+R00269,U0036,U0089,V027,Ahmedabad,Navrangpura,Satellite,2026-06-03,15:07:00,27.5,68,500.38,completed
+R00270,U0078,U0006,V021,Delhi,Dwarka,Saket,2026-07-28,16:32:00,27.1,89,516.25,completed
+R00271,U0066,U0085,V026,Mumbai,Andheri,Powai,2026-07-26,04:37:00,27.8,77,465.28,in_progress
+R00272,U0023,U0078,V007,Pune,Hinjewadi,Kothrud,2026-08-22,01:43:00,32.3,99,447.65,completed
+R00273,U0060,U0040,V017,Chandigarh,Sector 17,Airport,2026-07-10,16:41:00,21.6,49,430.22,completed
+R00274,U0076,U0090,V018,Hyderabad,Madhapur,Gachibowli,2026-02-16,09:43:00,2.9,6,96.28,completed
+R00275,U0100,U0078,V007,Pune,Kothrud,Wakad,2026-11-30,13:58:00,18.9,62,398.51,completed
+R00276,U0088,U0056,V001,Ahmedabad,Satellite,Airport,2026-01-05,07:38:00,10.3,33,176.32,in_progress
+R00277,U0091,U0006,V021,Bengaluru,Electronic City,MG Road,2026-08-24,08:36:00,9.2,23,180.11,completed
+R00278,U0080,U0097,V013,Delhi,Connaught Place,Karol Bagh,2026-10-15,22:05:00,21.6,52,394.05,completed
+R00279,U0062,U0007,V003,Hyderabad,Madhapur,Banjara Hills,2026-05-14,22:23:00,25.5,85,368.57,completed
+R00280,U0020,U0040,V017,Pune,Hinjewadi,Shivajinagar,2026-03-13,00:52:00,23.6,83,336.1,completed
+R00281,U0054,U0097,V013,Chandigarh,Sector 17,Sector 22,2026-04-24,23:25:00,19.6,62,400.91,completed
+R00282,U0086,U0056,V012,Bengaluru,Indiranagar,MG Road,2026-02-19,16:04:00,6.2,15,152.11,completed
+R00283,U0098,U0089,V030,Mumbai,BKC,Powai,2026-04-24,12:07:00,9.4,31,174.57,completed
+R00284,U0043,U0056,V012,Bengaluru,MG Road,Koramangala,2026-03-02,16:03:00,3.8,11,102.85,cancelled
+R00285,U0080,U0007,V003,Ahmedabad,Satellite,Navrangpura,2026-09-29,10:11:00,15.6,52,222.17,cancelled
+R00286,U0026,U0082,V011,Chandigarh,Airport,Panchkula,2026-06-11,06:09:00,27.7,76,479.32,completed
+R00287,U0023,U0082,V011,Jaipur,Vaishali Nagar,C-Scheme,2026-04-18,05:45:00,21.0,47,403.4,completed
+R00288,U0100,U0007,V003,Mumbai,Colaba,Dadar,2026-07-26,14:38:00,33.9,87,395.51,cancelled
+R00289,U0026,U0032,V024,Hyderabad,Hitech City,Madhapur,2026-04-08,00:36:00,24.3,71,342.42,in_progress
+R00290,U0089,U0035,V029,Hyderabad,Madhapur,Gachibowli,2026-07-16,17:10:00,21.4,48,417.67,completed
+R00291,U0039,U0009,V010,Ahmedabad,Airport,Maninagar,2026-03-10,11:41:00,34.9,95,629.61,cancelled
+R00292,U0022,U0089,V030,Chandigarh,Sector 17,Sector 22,2026-03-09,07:12:00,26.2,76,346.85,completed
+R00293,U0047,U0052,V023,Jaipur,C-Scheme,Railway Station,2026-10-01,21:16:00,3.6,13,102.45,completed
+R00294,U0084,U0089,V027,Jaipur,Vaishali Nagar,Railway Station,2026-08-02,15:09:00,14.5,41,251.91,completed
+R00295,U0020,U0078,V007,Jaipur,Mansarovar,C-Scheme,2026-12-06,17:45:00,10.9,32,167.46,completed
+R00296,U0014,U0040,V017,Delhi,Rohini,Connaught Place,2026-09-12,06:46:00,22.1,70,431.39,completed
+R00297,U0026,U0056,V012,Chandigarh,Mohali,Sector 22,2026-10-08,16:56:00,32.0,97,503.43,completed
+R00298,U0031,U0056,V001,Jaipur,Railway Station,Vaishali Nagar,2026-10-21,22:50:00,18.3,63,356.39,completed
+R00299,U0010,U0032,V024,Delhi,Rohini,Dwarka,2026-06-01,09:00:00,17.3,37,245.2,cancelled
+R00300,U0006,U0088,V028,Bengaluru,Koramangala,MG Road,2026-03-01,03:14:00,30.1,100,348.62,cancelled
+R00301,U0018,U0061,V022,Mumbai,Powai,BKC,2026-11-15,09:09:00,31.0,66,582.38,cancelled
+R00302,U0024,U0097,V004,Chandigarh,Panchkula,Airport,2026-07-17,23:32:00,30.1,96,521.77,completed
+R00303,U0022,U0097,V004,Mumbai,BKC,Andheri,2026-02-23,14:12:00,32.1,87,530.37,completed
+R00304,U0057,U0031,V006,Chandigarh,Mohali,Sector 17,2026-09-05,16:39:00,5.7,15,104.36,completed
+R00305,U0034,U0006,V021,Hyderabad,Hitech City,Gachibowli,2026-09-23,17:51:00,24.7,72,388.22,completed
+R00306,U0094,U0074,V008,Ahmedabad,Maninagar,SG Highway,2026-10-13,20:55:00,3.8,11,88.37,completed
+R00307,U0061,U0088,V028,Ahmedabad,Satellite,Navrangpura,2026-06-14,08:13:00,12.9,31,232.85,cancelled
+R00308,U0071,U0006,V021,Chandigarh,Panchkula,Sector 22,2026-08-24,15:09:00,28.4,76,547.94,completed
+R00309,U0058,U0082,V011,Delhi,Saket,Connaught Place,2026-07-26,14:04:00,3.2,9,100.79,completed
+R00310,U0078,U0013,V020,Bengaluru,MG Road,Indiranagar,2026-06-24,12:24:00,29.2,94,558.89,cancelled
+R00311,U0043,U0090,V018,Ahmedabad,Maninagar,SG Highway,2026-02-19,22:29:00,9.3,23,207.46,completed
+R00312,U0038,U0090,V018,Hyderabad,Hitech City,Banjara Hills,2026-09-10,04:47:00,29.1,91,443.17,completed
+R00313,U0033,U0013,V020,Pune,Kothrud,Hinjewadi,2026-04-21,15:36:00,29.2,67,425.81,cancelled
+R00314,U0097,U0024,V014,Jaipur,Railway Station,Airport,2026-03-05,15:22:00,17.1,49,293.6,in_progress
+R00315,U0064,U0056,V001,Jaipur,Tonk Road,C-Scheme,2026-09-05,17:21:00,27.8,94,496.09,in_progress
+R00316,U0023,U0032,V024,Mumbai,Andheri,Dadar,2026-11-07,10:59:00,18.6,48,394.97,in_progress
+R00317,U0089,U0039,V025,Pune,Viman Nagar,Shivajinagar,2026-05-31,15:27:00,28.6,63,486.09,completed
+R00318,U0096,U0040,V017,Bengaluru,MG Road,Koramangala,2026-11-20,07:25:00,8.6,25,153.49,in_progress
+R00319,U0045,U0089,V030,Mumbai,BKC,Bandra,2026-10-05,23:41:00,23.0,71,432.48,in_progress
+R00320,U0072,U0083,V016,Chandigarh,Airport,Mohali,2026-01-07,17:50:00,5.5,14,102.63,cancelled
+R00321,U0008,U0078,V007,Bengaluru,Indiranagar,Koramangala,2026-03-16,02:07:00,24.8,61,461.2,completed
+R00322,U0005,U0056,V012,Ahmedabad,Navrangpura,Satellite,2026-07-19,08:06:00,18.9,60,352.41,in_progress
+R00323,U0089,U0061,V022,Jaipur,C-Scheme,Airport,2026-06-10,18:50:00,3.8,12,89.95,cancelled
+R00324,U0100,U0088,V028,Ahmedabad,Satellite,Maninagar,2026-10-07,20:35:00,8.5,26,144.8,in_progress
+R00325,U0058,U0031,V006,Delhi,Dwarka,IGI Airport,2026-03-03,12:52:00,3.3,8,85.85,in_progress
+R00326,U0021,U0096,V019,Bengaluru,Whitefield,Koramangala,2026-03-21,01:21:00,7.1,18,119.25,cancelled
+R00327,U0081,U0013,V020,Bengaluru,Electronic City,Koramangala,2026-06-12,17:56:00,9.3,21,143.71,completed
+R00328,U0065,U0031,V006,Chandigarh,Airport,Panchkula,2026-06-28,07:33:00,31.2,93,449.96,completed
+R00329,U0038,U0078,V007,Ahmedabad,Airport,Navrangpura,2026-12-09,11:48:00,16.7,56,304.24,completed
+R00330,U0080,U0074,V008,Jaipur,Railway Station,Mansarovar,2026-02-28,13:10:00,10.5,32,152.33,cancelled
+R00331,U0067,U0089,V027,Hyderabad,Banjara Hills,Secunderabad,2026-01-23,10:07:00,31.6,72,507.15,cancelled
+R00332,U0013,U0031,V006,Jaipur,Railway Station,Vaishali Nagar,2026-12-10,21:29:00,27.5,91,424.99,completed
+R00333,U0014,U0078,V007,Chandigarh,Sector 17,Sector 22,2026-08-24,11:19:00,3.3,7,83.29,completed
+R00334,U0033,U0090,V018,Delhi,Karol Bagh,Dwarka,2026-07-28,13:14:00,16.9,44,262.13,completed
+R00335,U0050,U0061,V022,Delhi,Karol Bagh,Connaught Place,2026-02-02,19:59:00,3.5,11,91.27,in_progress
+R00336,U0065,U0097,V004,Bengaluru,Koramangala,Whitefield,2026-08-13,13:01:00,15.0,45,258.99,completed
+R00337,U0069,U0074,V008,Mumbai,BKC,Dadar,2026-06-01,21:38:00,6.8,21,168.95,in_progress
+R00338,U0094,U0006,V021,Hyderabad,Hitech City,Gachibowli,2026-01-22,00:10:00,20.9,54,356.99,completed
+R00339,U0011,U0009,V010,Pune,Viman Nagar,Kothrud,2026-11-27,17:29:00,6.7,15,149.2,cancelled
+R00340,U0033,U0078,V007,Delhi,Dwarka,Karol Bagh,2026-10-09,15:44:00,23.3,49,418.85,completed
+R00341,U0033,U0097,V004,Pune,Wakad,Shivajinagar,2026-07-02,04:22:00,24.2,57,349.1,completed
+R00342,U0009,U0035,V029,Pune,Viman Nagar,Shivajinagar,2026-06-18,21:02:00,23.8,72,315.64,cancelled
+R00343,U0073,U0056,V012,Hyderabad,Secunderabad,Gachibowli,2026-06-10,08:24:00,27.9,86,484.91,completed
+R00344,U0036,U0089,V027,Hyderabad,Gachibowli,Madhapur,2026-08-25,15:12:00,13.8,34,251.52,cancelled
+R00345,U0023,U0006,V021,Delhi,Rohini,Dwarka,2026-04-11,08:59:00,26.2,77,478.53,in_progress
+R00346,U0003,U0088,V028,Jaipur,Airport,Tonk Road,2026-07-27,20:08:00,9.0,18,156.11,in_progress
+R00347,U0070,U0083,V016,Mumbai,Powai,Dadar,2026-10-29,09:55:00,6.4,18,114.22,completed
+R00348,U0047,U0040,V017,Jaipur,Railway Station,Malviya Nagar,2026-03-26,17:32:00,6.6,15,144.64,in_progress
+R00349,U0073,U0061,V022,Mumbai,BKC,Dadar,2026-01-21,07:28:00,27.1,64,380.48,completed
+R00350,U0030,U0051,V002,Pune,Wakad,Viman Nagar,2026-08-29,15:31:00,31.1,64,537.52,cancelled
+R00351,U0014,U0052,V023,Bengaluru,Koramangala,Indiranagar,2026-12-01,12:55:00,14.1,42,292.02,cancelled
+R00352,U0067,U0090,V009,Chandigarh,Sector 22,Panchkula,2026-06-26,16:37:00,28.2,94,328.67,completed
+R00353,U0018,U0067,V015,Mumbai,Bandra,Andheri,2026-11-26,09:35:00,9.0,21,164.34,in_progress
+R00354,U0092,U0089,V027,Delhi,IGI Airport,Dwarka,2026-06-19,03:52:00,17.9,49,257.94,cancelled
+R00355,U0021,U0006,V021,Chandigarh,Sector 17,Sector 22,2026-03-07,19:34:00,21.5,47,359.2,completed
+R00356,U0074,U0084,V005,Jaipur,Malviya Nagar,Mansarovar,2026-09-22,13:50:00,21.8,62,266.65,completed
+R00357,U0093,U0032,V024,Bengaluru,Whitefield,Indiranagar,2026-11-07,16:05:00,30.6,69,579.68,cancelled
+R00358,U0077,U0084,V005,Mumbai,Colaba,BKC,2026-03-27,23:24:00,13.3,36,248.69,completed
+R00359,U0030,U0097,V013,Chandigarh,Sector 22,Sector 17,2026-04-14,17:50:00,30.4,84,463.86,completed
+R00360,U0020,U0013,V020,Delhi,Dwarka,Saket,2026-11-04,01:19:00,31.0,87,564.91,in_progress
+R00361,U0012,U0083,V016,Mumbai,Colaba,BKC,2026-11-29,14:43:00,19.2,49,244.51,completed
+R00362,U0068,U0024,V014,Pune,Shivajinagar,Wakad,2026-10-29,23:46:00,21.0,55,303.1,completed
+R00363,U0099,U0074,V008,Delhi,Rohini,Karol Bagh,2026-07-29,08:47:00,8.2,25,185.26,in_progress
+R00364,U0074,U0040,V017,Delhi,Karol Bagh,Connaught Place,2026-12-02,07:00:00,24.7,61,372.53,cancelled
+R00365,U0020,U0024,V014,Bengaluru,Koramangala,Electronic City,2026-07-07,20:53:00,11.1,34,231.42,in_progress
+R00366,U0053,U0090,V018,Ahmedabad,Satellite,Maninagar,2026-10-12,16:30:00,10.4,26,181.23,in_progress
+R00367,U0091,U0097,V013,Mumbai,BKC,Andheri,2026-08-17,23:52:00,33.3,72,530.35,completed
+R00368,U0044,U0085,V026,Jaipur,Malviya Nagar,C-Scheme,2026-02-16,04:57:00,17.6,51,234.96,completed
+R00369,U0034,U0074,V008,Hyderabad,Hitech City,Banjara Hills,2026-07-25,20:57:00,23.7,58,487.52,cancelled
+R00370,U0008,U0039,V025,Mumbai,BKC,Dadar,2026-01-06,06:53:00,30.1,102,486.37,cancelled
+R00371,U0025,U0051,V002,Pune,Wakad,Kothrud,2026-07-04,08:09:00,23.6,82,299.45,completed
+R00372,U0036,U0039,V025,Chandigarh,Mohali,Panchkula,2026-10-28,06:50:00,19.1,59,247.8,cancelled
+R00373,U0012,U0090,V018,Bengaluru,MG Road,Koramangala,2026-05-22,07:43:00,22.0,50,449.08,completed
+R00374,U0074,U0056,V001,Bengaluru,Indiranagar,Electronic City,2026-02-24,19:04:00,4.4,11,126.5,in_progress
+R00375,U0066,U0090,V009,Bengaluru,Electronic City,MG Road,2026-09-05,08:18:00,27.0,93,426.5,in_progress
+R00376,U0059,U0035,V029,Jaipur,C-Scheme,Vaishali Nagar,2026-02-04,13:03:00,22.9,80,413.51,completed
+R00377,U0030,U0085,V026,Hyderabad,Secunderabad,Madhapur,2026-10-02,00:19:00,25.1,60,360.9,in_progress
+R00378,U0052,U0061,V022,Hyderabad,Hitech City,Gachibowli,2026-06-10,12:04:00,9.2,26,152.13,cancelled
+R00379,U0096,U0061,V022,Pune,Shivajinagar,Kothrud,2026-05-04,09:03:00,8.8,20,152.78,completed
+R00380,U0080,U0056,V012,Mumbai,Andheri,BKC,2026-12-06,16:48:00,22.3,70,376.67,completed
+R00381,U0006,U0088,V028,Ahmedabad,Maninagar,Airport,2026-10-22,09:22:00,18.2,63,377.04,cancelled
+R00382,U0036,U0097,V013,Pune,Wakad,Kothrud,2026-09-27,14:26:00,17.8,50,303.5,completed
+R00383,U0051,U0088,V028,Mumbai,Dadar,Andheri,2026-08-24,10:46:00,24.7,50,338.85,in_progress
+R00384,U0075,U0097,V004,Hyderabad,Madhapur,Banjara Hills,2026-10-08,08:58:00,9.8,27,197.07,completed
+R00385,U0047,U0031,V006,Ahmedabad,SG Highway,Satellite,2026-07-10,12:27:00,30.2,73,395.89,cancelled
+R00386,U0017,U0096,V019,Pune,Hinjewadi,Viman Nagar,2026-10-12,14:45:00,30.3,70,566.17,completed
+R00387,U0095,U0084,V005,Ahmedabad,Navrangpura,Satellite,2026-09-13,04:35:00,34.9,114,556.39,cancelled
+R00388,U0093,U0082,V011,Ahmedabad,Maninagar,Airport,2026-10-18,01:37:00,15.1,46,204.16,in_progress
+R00389,U0033,U0083,V016,Delhi,Saket,Rohini,2026-07-04,12:17:00,20.5,70,297.55,completed
+R00390,U0003,U0024,V014,Delhi,Rohini,Karol Bagh,2026-10-23,19:39:00,23.4,66,485.26,completed
+R00391,U0037,U0056,V012,Hyderabad,Banjara Hills,Secunderabad,2026-02-10,13:00:00,22.3,60,459.99,cancelled
+R00392,U0022,U0006,V021,Hyderabad,Secunderabad,Banjara Hills,2026-02-10,05:31:00,13.3,33,256.17,completed
+R00393,U0091,U0090,V009,Chandigarh,Mohali,Panchkula,2026-10-28,17:46:00,33.9,89,440.1,completed
+R00394,U0003,U0084,V005,Pune,Viman Nagar,Hinjewadi,2026-03-27,13:33:00,5.4,11,141.7,completed
+R00395,U0071,U0051,V002,Jaipur,Airport,C-Scheme,2026-02-12,03:32:00,10.7,24,215.06,in_progress
+R00396,U0050,U0009,V010,Pune,Kothrud,Viman Nagar,2026-11-17,04:18:00,6.3,21,109.62,cancelled
+R00397,U0085,U0056,V012,Hyderabad,Secunderabad,Banjara Hills,2026-05-20,18:43:00,16.7,58,316.85,in_progress
+R00398,U0023,U0096,V019,Ahmedabad,Airport,SG Highway,2026-11-24,21:49:00,19.6,66,325.96,in_progress
+R00399,U0030,U0085,V026,Delhi,Saket,Rohini,2026-07-31,08:52:00,7.1,14,149.44,completed
+R00400,U0098,U0088,V028,Mumbai,Powai,BKC,2026-10-01,00:17:00,24.7,68,459.94,cancelled
+R00401,U0039,U0056,V001,Chandigarh,Mohali,Sector 22,2026-10-08,12:45:00,8.2,27,159.26,completed
+R00402,U0032,U0031,V006,Chandigarh,Panchkula,Sector 22,2026-02-10,14:24:00,22.6,63,433.71,completed
+R00403,U0079,U0085,V026,Bengaluru,Koramangala,MG Road,2026-04-07,02:20:00,8.0,19,170.86,cancelled
+R00404,U0080,U0067,V015,Bengaluru,MG Road,Electronic City,2026-06-14,00:39:00,7.0,24,116.39,completed
+R00405,U0014,U0009,V010,Bengaluru,Indiranagar,Electronic City,2026-04-30,03:04:00,7.0,19,136.54,completed
+R00406,U0040,U0085,V026,Ahmedabad,Maninagar,SG Highway,2026-06-19,02:44:00,29.8,102,358.03,completed
+R00407,U0100,U0097,V013,Delhi,Karol Bagh,Saket,2026-04-09,08:32:00,29.0,94,366.83,completed
+R00408,U0099,U0052,V023,Pune,Shivajinagar,Wakad,2026-01-18,06:47:00,17.2,54,297.67,completed
+R00409,U0027,U0083,V016,Chandigarh,Mohali,Airport,2026-11-19,01:26:00,26.6,75,340.24,completed
+R00410,U0062,U0006,V021,Bengaluru,Indiranagar,Koramangala,2026-12-08,07:26:00,34.1,80,519.24,completed
+R00411,U0002,U0031,V006,Bengaluru,MG Road,Whitefield,2026-05-05,00:18:00,34.0,98,596.37,cancelled
+R00412,U0089,U0013,V020,Mumbai,Powai,Andheri,2026-03-22,17:03:00,5.0,15,136.89,completed
+R00413,U0098,U0006,V021,Jaipur,Vaishali Nagar,Mansarovar,2026-10-02,03:39:00,6.2,15,161.78,completed
+R00414,U0083,U0039,V025,Hyderabad,Secunderabad,Gachibowli,2026-07-13,12:13:00,25.9,62,313.2,completed
+R00415,U0091,U0067,V015,Bengaluru,MG Road,Electronic City,2026-10-18,06:22:00,19.9,49,327.89,completed
+R00416,U0077,U0089,V030,Mumbai,Andheri,Colaba,2026-08-19,10:05:00,29.0,82,453.51,completed
+R00417,U0100,U0006,V021,Chandigarh,Sector 22,Sector 17,2026-07-06,21:10:00,9.9,31,202.65,in_progress
+R00418,U0069,U0089,V027,Chandigarh,Sector 22,Panchkula,2026-03-20,20:55:00,11.3,30,190.75,in_progress
+R00419,U0013,U0040,V017,Delhi,Connaught Place,Dwarka,2026-01-17,06:53:00,5.5,13,101.57,completed
+R00420,U0083,U0089,V027,Chandigarh,Panchkula,Mohali,2026-07-07,07:32:00,22.0,46,449.18,completed
+R00421,U0027,U0006,V021,Ahmedabad,Navrangpura,SG Highway,2026-07-04,19:02:00,26.5,88,506.05,completed
+R00422,U0091,U0051,V002,Bengaluru,MG Road,Whitefield,2026-06-05,02:39:00,33.2,114,406.02,completed
+R00423,U0093,U0074,V008,Chandigarh,Sector 22,Airport,2026-12-03,08:29:00,20.8,71,357.54,in_progress
+R00424,U0072,U0024,V014,Delhi,IGI Airport,Karol Bagh,2026-08-23,23:58:00,24.0,80,321.03,completed
+R00425,U0024,U0090,V018,Chandigarh,Airport,Mohali,2026-10-01,20:28:00,16.6,42,258.08,completed
+R00426,U0042,U0088,V028,Hyderabad,Secunderabad,Banjara Hills,2026-11-08,08:12:00,20.6,48,392.96,completed
+R00427,U0096,U0090,V009,Hyderabad,Secunderabad,Banjara Hills,2026-01-01,01:10:00,34.4,100,549.25,cancelled
+R00428,U0039,U0056,V001,Bengaluru,Indiranagar,MG Road,2026-01-12,23:32:00,29.1,98,469.9,completed
+R00429,U0074,U0089,V030,Mumbai,Andheri,BKC,2026-07-02,05:19:00,6.6,17,145.58,cancelled
+R00430,U0030,U0090,V009,Bengaluru,Whitefield,Electronic City,2026-04-22,02:38:00,25.9,83,344.3,in_progress
+R00431,U0089,U0052,V023,Delhi,Karol Bagh,Rohini,2026-10-23,13:01:00,4.6,10,122.92,completed
+R00432,U0045,U0035,V029,Chandigarh,Panchkula,Sector 17,2026-12-01,20:33:00,32.6,96,556.49,completed
+R00433,U0007,U0009,V010,Jaipur,Mansarovar,Tonk Road,2026-03-18,11:09:00,18.6,43,239.46,in_progress
+R00434,U0094,U0097,V013,Ahmedabad,Airport,Navrangpura,2026-08-10,09:53:00,28.0,62,409.71,completed
+R00435,U0061,U0096,V019,Jaipur,Tonk Road,C-Scheme,2026-02-13,13:36:00,18.6,59,252.82,completed
+R00436,U0018,U0083,V016,Pune,Shivajinagar,Wakad,2026-04-11,19:09:00,22.3,69,317.42,in_progress
+R00437,U0010,U0090,V009,Chandigarh,Mohali,Sector 17,2026-12-10,14:07:00,16.0,40,251.19,completed
+R00438,U0077,U0006,V021,Jaipur,Airport,Mansarovar,2026-06-29,21:02:00,29.1,93,499.21,completed
+R00439,U0057,U0051,V002,Pune,Kothrud,Viman Nagar,2026-02-13,03:50:00,26.4,62,456.55,completed
+R00440,U0019,U0088,V028,Bengaluru,Whitefield,Koramangala,2026-06-06,15:21:00,17.5,44,336.55,completed
+R00441,U0028,U0078,V007,Bengaluru,MG Road,Electronic City,2026-03-14,23:43:00,25.1,51,427.7,in_progress
+R00442,U0085,U0040,V017,Jaipur,Mansarovar,Malviya Nagar,2026-05-26,06:51:00,28.0,82,338.38,completed
+R00443,U0084,U0056,V001,Delhi,Saket,Rohini,2026-02-25,00:39:00,11.7,39,202.7,completed
+R00444,U0049,U0040,V017,Delhi,Rohini,Saket,2026-09-30,03:00:00,8.2,23,160.8,in_progress
+R00445,U0092,U0056,V001,Jaipur,Malviya Nagar,Tonk Road,2026-06-20,16:43:00,15.0,34,241.82,completed
+R00446,U0046,U0056,V012,Bengaluru,Indiranagar,Koramangala,2026-11-17,08:47:00,31.0,103,582.35,completed
+R00447,U0004,U0090,V018,Bengaluru,Indiranagar,MG Road,2026-07-21,22:25:00,6.5,20,140.46,completed
+R00448,U0087,U0013,V020,Pune,Shivajinagar,Kothrud,2026-03-20,14:33:00,34.0,114,485.76,in_progress
+R00449,U0070,U0084,V005,Pune,Kothrud,Wakad,2026-06-08,23:30:00,25.3,70,328.8,completed
+R00450,U0099,U0084,V005,Mumbai,Powai,Andheri,2026-09-30,04:02:00,8.1,26,136.61,in_progress
+R00451,U0004,U0039,V025,Hyderabad,Secunderabad,Banjara Hills,2026-08-15,21:44:00,32.8,79,602.99,completed
+R00452,U0014,U0084,V005,Mumbai,Andheri,Colaba,2026-05-17,20:40:00,20.7,49,295.26,in_progress
+R00453,U0088,U0056,V001,Hyderabad,Hitech City,Secunderabad,2026-09-15,20:38:00,17.5,52,248.98,completed
+R00454,U0050,U0083,V016,Ahmedabad,Satellite,Airport,2026-04-26,01:06:00,15.5,54,329.1,completed
+R00455,U0053,U0074,V008,Pune,Kothrud,Hinjewadi,2026-08-13,21:03:00,18.2,45,301.95,completed
+R00456,U0032,U0024,V014,Chandigarh,Sector 17,Panchkula,2026-07-21,20:52:00,33.0,94,534.24,completed
+R00457,U0083,U0035,V029,Jaipur,Tonk Road,Vaishali Nagar,2026-08-22,01:26:00,31.0,73,505.07,cancelled
+R00458,U0095,U0051,V002,Chandigarh,Airport,Sector 17,2026-05-30,15:00:00,15.1,37,308.47,completed
+R00459,U0060,U0031,V006,Chandigarh,Mohali,Sector 17,2026-03-14,15:49:00,29.4,79,530.21,in_progress
+R00460,U0015,U0031,V006,Mumbai,Dadar,BKC,2026-08-19,00:51:00,7.9,23,174.67,completed
+R00461,U0026,U0035,V029,Ahmedabad,Navrangpura,Maninagar,2026-11-29,05:35:00,25.7,56,328.41,completed
+R00462,U0058,U0006,V021,Hyderabad,Hitech City,Secunderabad,2026-11-10,05:27:00,14.5,37,290.26,in_progress
+R00463,U0043,U0096,V019,Mumbai,Bandra,BKC,2026-01-27,14:19:00,12.2,38,272.51,completed
+R00464,U0037,U0006,V021,Mumbai,Andheri,Bandra,2026-01-02,21:15:00,27.3,55,440.27,completed
+R00465,U0064,U0090,V018,Jaipur,Tonk Road,C-Scheme,2026-04-22,20:05:00,23.8,64,377.65,completed
+R00466,U0077,U0013,V020,Jaipur,Malviya Nagar,Tonk Road,2026-11-14,21:27:00,20.4,66,257.98,completed
+R00467,U0019,U0051,V002,Hyderabad,Hitech City,Gachibowli,2026-12-08,19:43:00,29.7,73,588.02,completed
+R00468,U0007,U0097,V004,Chandigarh,Sector 22,Airport,2026-11-09,22:33:00,24.8,72,468.73,completed
+R00469,U0023,U0067,V015,Hyderabad,Hitech City,Banjara Hills,2026-06-15,12:34:00,31.6,102,576.7,completed
+R00470,U0071,U0007,V003,Bengaluru,Electronic City,Indiranagar,2026-05-21,11:14:00,19.4,54,360.49,completed
+R00471,U0079,U0051,V002,Delhi,Karol Bagh,IGI Airport,2026-09-05,23:30:00,22.0,70,404.95,completed
+R00472,U0055,U0013,V020,Hyderabad,Madhapur,Banjara Hills,2026-11-11,19:12:00,18.4,57,311.43,completed
+R00473,U0024,U0035,V029,Pune,Viman Nagar,Kothrud,2026-03-02,00:49:00,17.3,55,332.82,completed
+R00474,U0027,U0085,V026,Chandigarh,Panchkula,Sector 17,2026-06-29,19:07:00,28.6,66,495.9,completed
+R00475,U0089,U0009,V010,Bengaluru,Whitefield,Koramangala,2026-09-17,18:46:00,12.7,26,250.39,completed
+R00476,U0044,U0097,V013,Jaipur,Airport,Malviya Nagar,2026-06-19,11:32:00,32.4,88,507.36,completed
+R00477,U0005,U0006,V021,Mumbai,Dadar,Bandra,2026-10-02,11:26:00,17.3,56,362.46,cancelled
+R00478,U0008,U0089,V027,Bengaluru,MG Road,Koramangala,2026-10-02,00:38:00,8.9,27,198.04,in_progress
+R00479,U0046,U0007,V003,Mumbai,Powai,Andheri,2026-07-12,21:23:00,19.6,44,347.84,completed
+R00480,U0024,U0013,V020,Delhi,Rohini,IGI Airport,2026-05-20,14:07:00,4.9,16,110.39,completed
+R00481,U0039,U0078,V007,Bengaluru,Indiranagar,Whitefield,2026-01-20,06:53:00,32.1,86,373.2,completed
+R00482,U0062,U0035,V029,Mumbai,Bandra,Powai,2026-09-26,10:35:00,27.6,61,537.55,cancelled
+R00483,U0067,U0061,V022,Mumbai,Bandra,Andheri,2026-07-18,17:49:00,5.8,14,105.3,cancelled
+R00484,U0077,U0088,V028,Delhi,Rohini,Saket,2026-02-22,17:46:00,27.3,85,323.52,completed
+R00485,U0098,U0009,V010,Pune,Viman Nagar,Kothrud,2026-05-27,09:26:00,19.6,62,359.39,completed
+R00486,U0035,U0084,V005,Mumbai,Powai,Andheri,2026-11-15,19:06:00,19.0,44,294.9,completed
+R00487,U0041,U0090,V009,Mumbai,BKC,Powai,2026-05-06,05:50:00,4.4,13,102.41,in_progress
+R00488,U0057,U0051,V002,Mumbai,Andheri,Dadar,2026-02-24,13:05:00,3.8,10,89.12,completed
+R00489,U0077,U0035,V029,Ahmedabad,Airport,Maninagar,2026-06-20,06:45:00,25.5,77,422.43,completed
+R00490,U0097,U0039,V025,Ahmedabad,Airport,Satellite,2026-08-28,03:19:00,17.0,51,323.66,completed
+R00491,U0060,U0083,V016,Pune,Kothrud,Wakad,2026-05-13,12:24:00,14.9,45,283.2,in_progress
+R00492,U0042,U0067,V015,Ahmedabad,Navrangpura,Airport,2026-02-27,11:59:00,17.8,58,268.22,cancelled
+R00493,U0045,U0013,V020,Mumbai,Colaba,Andheri,2026-02-24,11:07:00,20.4,43,304.47,cancelled
+R00494,U0060,U0097,V013,Chandigarh,Sector 22,Airport,2026-03-23,16:27:00,14.7,37,299.68,in_progress
+R00495,U0076,U0024,V014,Chandigarh,Airport,Mohali,2026-05-01,05:54:00,23.9,51,484.23,in_progress
+R00496,U0074,U0089,V027,Ahmedabad,Navrangpura,SG Highway,2026-10-12,03:19:00,29.1,66,586.35,completed
+R00497,U0009,U0013,V020,Delhi,IGI Airport,Karol Bagh,2026-06-17,16:52:00,23.3,49,323.63,cancelled
+R00498,U0018,U0035,V029,Jaipur,Airport,Malviya Nagar,2026-08-20,18:08:00,11.6,34,207.68,completed
+R00499,U0027,U0061,V022,Hyderabad,Madhapur,Banjara Hills,2026-06-26,03:02:00,21.2,62,354.39,cancelled
+R00500,U0017,U0088,V028,Bengaluru,Whitefield,Koramangala,2026-01-28,00:01:00,25.2,81,378.48,in_progress

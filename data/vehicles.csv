@@ -1,0 +1,31 @@
+vehicle_id,driver_id,make,model,vehicle_type,registration_number,manufacturing_year,capacity,status
+V001,U0056,Toyota,Innova,Sedan,RJ01NL7624,2019,6,active
+V002,U0051,Maruti Suzuki,Swift,SUV,RJ19XA2375,2023,4,inactive
+V003,U0007,Tata,Nexon,Sedan,RJ13LG8449,2022,4,inactive
+V004,U0097,Toyota,Innova,Sedan,RJ09CR1317,2025,4,active
+V005,U0084,Honda,City,Hatchback,RJ25WB1508,2020,4,active
+V006,U0031,Tata,Nexon,Hatchback,RJ16XD4571,2024,4,active
+V007,U0078,Tata,Nexon,SUV,RJ24YD3683,2021,4,active
+V008,U0074,Toyota,Innova,SUV,RJ30NN4249,2018,7,active
+V009,U0090,Hyundai,i20,Sedan,RJ28XV2983,2017,4,inactive
+V010,U0009,Mahindra,XUV300,SUV,RJ21LA7882,2024,4,inactive
+V011,U0082,Mahindra,XUV300,Sedan,RJ23EP3885,2025,4,inactive
+V012,U0056,Renault,Kwid,SUV,RJ19JL5022,2018,4,inactive
+V013,U0097,Honda,City,Sedan,RJ19VX7209,2022,4,inactive
+V014,U0024,Mahindra,XUV300,Sedan,RJ07MJ6576,2021,7,active
+V015,U0067,Maruti Suzuki,Swift,Hatchback,RJ03HZ7658,2024,7,active
+V016,U0083,Renault,Kwid,SUV,RJ16QA2524,2021,4,inactive
+V017,U0040,Honda,City,SUV,RJ19MR9698,2022,6,active
+V018,U0090,Mahindra,XUV300,Sedan,RJ09KJ4777,2018,4,active
+V019,U0096,Hyundai,i20,SUV,RJ25YF4138,2020,6,active
+V020,U0013,Toyota,Innova,Hatchback,RJ10HM3939,2021,4,active
+V021,U0006,Toyota,Innova,Hatchback,RJ18KY3068,2024,4,active
+V022,U0061,Toyota,Innova,Sedan,RJ15LF1841,2021,6,active
+V023,U0052,Hyundai,i20,Sedan,RJ03UW1878,2019,4,active
+V024,U0032,Hyundai,i20,Hatchback,RJ18PV4697,2025,6,inactive
+V025,U0039,Renault,Kwid,SUV,RJ14KU1986,2018,4,active
+V026,U0085,Toyota,Innova,Hatchback,RJ06HF2229,2019,4,inactive
+V027,U0089,Renault,Kwid,SUV,RJ16KB4792,2021,4,inactive
+V028,U0088,Hyundai,i20,Hatchback,RJ30JW4241,2023,4,active
+V029,U0035,Tata,Nexon,Hatchback,RJ03BF6039,2021,6,active
+V030,U0089,Renault,Kwid,Sedan,RJ23NJ9199,2025,6,inactive
